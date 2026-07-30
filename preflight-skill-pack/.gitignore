@@ -1,0 +1,30 @@
+# ── Private organization assets (EY templates, brand materials) ──
+/private-assets/
+*.potx
+*.pptm
+*.ppam
+
+# ── Generated artifacts ──
+/generated/
+/local-outputs/
+
+# ── Temporary and cache ──
+/tmp/
+/.preflight-cache/
+
+# ── Local user material ──
+/local-inputs/
+
+# ── OS and editor ──
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── Node (for scripts/) ──
+node_modules/
+npm-debug.log*
+
+# ── Environment ──
+.env
+.env.*

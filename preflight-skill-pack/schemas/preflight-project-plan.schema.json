@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "preflight/preflight-project-plan.schema.json",
+  "title": "PreflightProjectPlan",
+  "description": "The single unified plan the preflight-orchestrator holds and threads through every specialist. This is what prevents artifact cross-contamination (one scenario's facts leaking into another's deck). Every specialist reads from and writes into this one plan; the runtime renders it; the review verdicts it. brand_profile + accessibility_contract are required so the orchestrator always threads at least two specialist outputs.",
+  "type": "object",
+  "required": ["project_id", "artifact_family", "language", "audience", "purpose", "confirmed_facts", "user_prohibitions", "missing_information", "brand_profile", "accessibility_contract", "runtime_target"],
+  "additionalProperties": false,
+  "properties": {
+    "project_id": { "type": "string", "minLength": 1 },
+    "artifact_family": { "enum": ["message", "document", "slides"] },
+    "language": { "enum": ["en", "zh", "bilingual"] },
+    "audience": { "type": "string", "minLength": 1 },
+    "purpose": { "type": "string", "minLength": 1 },
+    "confirmed_facts": { "type": "array", "items": { "type": "string" } },
+    "user_prohibitions": { "type": "array", "items": { "type": "string" } },
+    "missing_information": { "type": "array", "items": { "type": "string" } },
+    "brand_profile": { "$ref": "brand-profile.schema.json" },
+    "accessibility_contract": { "$ref": "accessibility-contract.schema.json" },
+    "outline": {
+      "type": ["array", "null"],
+      "items": { "type": "string" }
+    },
+    "artifact_plan": {
+      "oneOf": [
+        { "type": "array", "items": { "$ref": "composed-slide-plan.schema.json" } },
+        { "type": "object" }
+      ]
+    },
+    "human_voice_profile": { "$ref": "human-voice-result.schema.json" },
+    "runtime_target": { "type": "string", "minLength": 1 }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "artifact_family": { "const": "slides" } } },
+      "then": {
+        "required": ["artifact_plan"],
+        "properties": {
+          "artifact_plan": { "type": "array", "minItems": 1, "items": { "$ref": "composed-slide-plan.schema.json" } }
+        }
+      }
+    }
+  ]
+}

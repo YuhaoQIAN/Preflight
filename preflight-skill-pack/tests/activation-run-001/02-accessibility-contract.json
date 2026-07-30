@@ -1,0 +1,17 @@
+{
+  "automatically_applied": [
+    "每页唯一原生标题（6/6）",
+    "中文 CJK runs 设置 zh-CN (2052) 语言元数据",
+    "Latin/数字 runs 设置 en-US (1033)",
+    "Spectrum 边框与分隔线标记为 decorative 并排除出阅读顺序",
+    "标题与 keyMessage 不重复",
+    "不以颜色作为唯一信息载体"
+  ],
+  "needs_human_review": [
+    {
+      "item": "Responsible AI 原则示意图的 alt text",
+      "reason": "尚无确认的视觉素材来源，alt text 需在素材确定后由人工核实事实准确性"
+    }
+  ],
+  "blocked": []
+}

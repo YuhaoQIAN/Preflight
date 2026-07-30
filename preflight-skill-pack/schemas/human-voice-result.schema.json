@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "preflight/human-voice-result.schema.json",
+  "title": "HumanVoiceResult",
+  "description": "Output contract of the human-voice-en and human-voice-zh skills. The humanizer edits FINAL drafted text only, never alt text, and skips protected spans (facts, figures, names, terms). max-change is measured in words altered, not characters. Prefer deleting an empty claim over swapping a strong AI word for a weak one.",
+  "type": "object",
+  "required": ["strength", "result", "changes", "protected_spans_skipped"],
+  "additionalProperties": false,
+  "properties": {
+    "strength": { "enum": ["preserve", "light", "natural", "strong"] },
+    "language": { "enum": ["en", "zh"] },
+    "genre": {
+      "enum": ["internal-email", "executive-briefing", "training-slide", "instruction", "public-post"]
+    },
+    "result": { "type": "string" },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["original", "revised", "category", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "original": { "type": "string" },
+          "revised": { "type": "string" },
+          "category": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "protected_spans_skipped": { "type": "integer", "minimum": 0 }
+  }
+}

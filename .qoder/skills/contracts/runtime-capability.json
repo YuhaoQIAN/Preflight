@@ -1,0 +1,25 @@
+{
+  "$id": "preflight/runtime-capability.json",
+  "description": "Machine-readable mirror of the capability matrix in preflight-orchestrator/runtime-map.md. The orchestrator MUST read this and never promise a real file for a family whose generation is not 'available'. benchmark-only means a hardcoded reference deck, not a general renderer; structured-text-only means clipboard text with no native exporter.",
+  "rule": "never-promise-file-unless-generation-available",
+  "families": {
+    "slides": {
+      "planning": "available",
+      "generation": "benchmark-only",
+      "validation": "partial",
+      "production_ready": false
+    },
+    "document": {
+      "planning": "available",
+      "generation": "unavailable",
+      "validation": "partial",
+      "production_ready": false
+    },
+    "message": {
+      "planning": "available",
+      "generation": "structured-text-only",
+      "validation": "partial",
+      "production_ready": false
+    }
+  }
+}

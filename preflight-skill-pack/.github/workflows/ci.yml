@@ -1,0 +1,34 @@
+name: Skill Pack CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify skills
+        run: node scripts/verify-skills.mjs
+
+      - name: Validate schemas
+        run: node scripts/validate-schemas.mjs
+
+      - name: Run contract tests
+        run: node scripts/run-contract-tests.mjs
+
+      - name: Check no proprietary files committed
+        run: |
+          if find . -name "*.potx" -o -name "*.pptm" -o -name "*.ppam" | grep -q .; then
+            echo "ERROR: Proprietary template files found in repository"
+            exit 1
+          fi
+          echo "No proprietary files found"

@@ -1,0 +1,23 @@
+{
+  "verdict": "needs-confirmation",
+  "summary": "Plan is structurally sound and brand-compliant; visual QA pending (no rendered preview available).",
+  "blocking": [],
+  "needs_confirmation": [
+    {
+      "item": "Visual acceptance evidence",
+      "why": "No rendered preview (PNG export) available; slides generation is benchmark-only, not a general renderer"
+    }
+  ],
+  "advisories": [
+    "Human voice applied at light strength; remaining patterns are non-blocking"
+  ],
+  "auto_applied": [
+    "unique slide titles (6/6)",
+    "en-US language metadata on Latin runs",
+    "decorative classification of dividers and brand chrome",
+    "Light theme selected (training = dense content)",
+    "pacing: expressive → dense → neutral → neutral → neutral → expressive",
+    "no fabricated statistics (all from confirmed-facts ledger)",
+    "no claim of 'fully accessible'"
+  ]
+}

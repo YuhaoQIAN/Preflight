@@ -1,0 +1,21 @@
+{
+  "brand_profile": "ey",
+  "template_theme": "light",
+  "reason": "Training content is dense and instructional; Light is safer for print and data legibility",
+  "tagline": "Building a better working world",
+  "logo": "Title slide only, black/dark variant on Light theme",
+  "typography": {
+    "latin_primary": "EY Interstate",
+    "chinese_office_regular": "微软雅黑",
+    "chinese_office_bold": "微软雅黑 Bold",
+    "chinese_cross_platform": "思源黑体",
+    "external_office_fallback": "思源黑体 → OS default CJK"
+  },
+  "deck_pacing": ["expressive", "dense", "neutral", "neutral", "neutral", "expressive"],
+  "yellow_usage": {
+    "purpose": "emphasis",
+    "maximum_competing_highlights_per_slide": 1,
+    "forbidden": ["full-background", "body-text-on-white", "gradient", "decorative-fill"]
+  },
+  "retired": ["ey-panel"]
+}

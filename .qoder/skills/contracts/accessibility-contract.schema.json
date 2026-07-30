@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "preflight/accessibility-contract.schema.json",
+  "title": "AccessibilityContract",
+  "description": "Output contract of the inclusive-accessible-design skill. A classification, never a verdict: every item lands in automatically_applied, needs_human_review, or blocked. Never a score, never 'fully accessible'. Canonical bucket name is needs_human_review (not needsConfirmation).",
+  "type": "object",
+  "required": ["automatically_applied", "needs_human_review", "blocked"],
+  "additionalProperties": false,
+  "properties": {
+    "automatically_applied": { "type": "array", "items": { "type": "string" } },
+    "needs_human_review": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "item": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "blocked": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "item": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  }
+}

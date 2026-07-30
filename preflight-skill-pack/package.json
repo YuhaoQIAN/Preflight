@@ -1,0 +1,27 @@
+{
+  "name": "preflight-skill-pack",
+  "version": "0.1.0",
+  "description": "A composable agent skill pack for brand-aware, human, inclusive business deliverables.",
+  "private": true,
+  "license": "PROPRIETARY",
+  "author": "EY CAAIC",
+  "keywords": [
+    "agent-skills",
+    "accessibility",
+    "inclusive-design",
+    "powerpoint",
+    "office-automation",
+    "humanizer",
+    "enterprise-ai",
+    "content-design"
+  ],
+  "scripts": {
+    "verify:skills": "node scripts/verify-skills.mjs",
+    "validate:schemas": "node scripts/validate-schemas.mjs",
+    "test:contracts": "node scripts/run-contract-tests.mjs",
+    "check": "npm run verify:skills && npm run validate:schemas && npm run test:contracts"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

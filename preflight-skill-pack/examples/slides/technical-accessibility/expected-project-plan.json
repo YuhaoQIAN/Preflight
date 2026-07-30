@@ -1,0 +1,51 @@
+{
+  "project_id": "example-technical-accessibility",
+  "artifact_family": "slides",
+  "language": "en",
+  "audience": "EY consultants (senior + junior) who create client-facing decks weekly",
+  "purpose": "Train team to fix the 4 most common accessibility failures in under 2 minutes per slide",
+  "confirmed_facts": [
+    "EY brand requires inclusiveness — it is brand identity, not optional",
+    "4 failures: missing alt text, no reading order, color-only meaning, no language tags",
+    "Alt text: state purpose + takeaway, not pixels",
+    "Reading order: decorative excluded, logical = visual",
+    "Color-only: never sole signal — add icon, label, or pattern",
+    "Language tags: zh-CN (2052), en-US (1033)",
+    "Microsoft Accessibility Checker catches ~60% of issues",
+    "Most fixes take under 2 minutes per slide"
+  ],
+  "user_prohibitions": [
+    "Do not claim 'fully accessible'",
+    "Do not use 'disability' in pitying or heroic framing",
+    "Do not fabricate statistics beyond what is listed"
+  ],
+  "missing_information": [],
+  "brand_profile": { "$ref": "expected-brand-profile.json" },
+  "accessibility_contract": {
+    "automatically_applied": [
+      "unique slide titles",
+      "en-US language metadata on Latin runs",
+      "decorative classification of dividers and brand chrome"
+    ],
+    "needs_human_review": [],
+    "blocked": []
+  },
+  "outline": [
+    "Why accessibility is a brand requirement",
+    "The 4 most common failures",
+    "Fix 1: Alt text (purpose + takeaway)",
+    "Fix 2: Reading order + color-only",
+    "Fix 3: Language tags",
+    "What the Checker catches vs. what needs you"
+  ],
+  "artifact_plan": { "$ref": "expected-slide-plan.json" },
+  "human_voice_profile": {
+    "strength": "light",
+    "language": "en",
+    "genre": "training-slide",
+    "result": "(edited text)",
+    "changes": [],
+    "protected_spans_skipped": 0
+  },
+  "runtime_target": "powerpoint-com-benchmark"
+}

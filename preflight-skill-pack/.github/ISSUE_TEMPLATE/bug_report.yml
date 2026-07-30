@@ -1,0 +1,30 @@
+name: Bug Report
+about: Report a contract violation, incorrect skill behavior, or schema mismatch
+labels: bug
+---
+
+## Summary
+
+<!-- One sentence: what is wrong -->
+
+## Which skill / schema
+
+<!-- e.g., deck-composer, brand-profile.schema.json -->
+
+## Expected behavior
+
+<!-- What the contract says should happen -->
+
+## Actual behavior
+
+<!-- What actually happened -->
+
+## Reproduction
+
+<!-- Steps or input that triggers the issue -->
+
+## Environment
+
+- Agent harness: <!-- Qoder / Copilot / other -->
+- Skill Pack version: <!-- 0.1.0 -->
+- OS: <!-- Windows / macOS -->

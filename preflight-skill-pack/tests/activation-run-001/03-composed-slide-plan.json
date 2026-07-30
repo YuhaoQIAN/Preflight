@@ -1,0 +1,83 @@
+[
+  {
+    "id": "slide-1",
+    "order": 1,
+    "narrativeRole": "opening",
+    "title": "Responsible AI 是安永的品牌承诺",
+    "keyMessage": "对客户而言，我们如何构建 AI 与如何交付 AI 同样重要。",
+    "visualArchetype": "statement",
+    "layoutFamily": "title-slide",
+    "templateCompatibility": ["ey-dark"],
+    "contentBudget": { "maxWords": 25, "maxItems": 2 },
+    "accessibilityRequirements": ["唯一原生标题", "zh-CN 语言元数据", "EY logo 仅标题页"],
+    "speakerNoteIntent": "开场定调：这不是合规要求，是安永身份的一部分。"
+  },
+  {
+    "id": "slide-2",
+    "order": 2,
+    "narrativeRole": "context",
+    "title": "什么是 Responsible AI",
+    "keyMessage": "Responsible AI 覆盖公平性、可解释性、隐私、安全与人类监督五个维度。",
+    "visualArchetype": "three-part-framework",
+    "layoutFamily": "content-body",
+    "templateCompatibility": ["ey-dark"],
+    "contentBudget": { "maxWords": 60, "maxItems": 5 },
+    "accessibilityRequirements": ["阅读顺序匹配视觉顺序", "不以颜色区分维度", "表头语义正确"],
+    "speakerNoteIntent": "逐条解释五个维度，各举一个客户场景中的真实风险。"
+  },
+  {
+    "id": "slide-3",
+    "order": 3,
+    "narrativeRole": "process",
+    "title": "在客户项目中落地",
+    "keyMessage": "每个 AI 项目在立项、开发、部署三个阶段各有对应的 Responsible AI 检查点。",
+    "visualArchetype": "process-flow",
+    "layoutFamily": "content-body",
+    "templateCompatibility": ["ey-dark"],
+    "contentBudget": { "maxWords": 55, "maxItems": 3 },
+    "accessibilityRequirements": ["流程图阅读顺序从左到右", "阶段标签不仅靠颜色", "zh-CN 语言标记"],
+    "speakerNoteIntent": "用最近一个审计项目的例子说明检查点如何触发。",
+    "factualInputsRequired": ["需确认具体检查点清单来源"]
+  },
+  {
+    "id": "slide-4",
+    "order": 4,
+    "narrativeRole": "scenario",
+    "title": "当模型出现偏差",
+    "keyMessage": "一个招聘筛选模型因训练数据偏差导致性别不均——发现、响应、修复的全过程。",
+    "visualArchetype": "scenario-journey",
+    "layoutFamily": "content-body",
+    "templateCompatibility": ["ey-dark"],
+    "contentBudget": { "maxWords": 50, "maxItems": 4 },
+    "accessibilityRequirements": ["场景叙述不含推断身份", "阅读顺序逻辑连贯", "无颜色唯一信号"],
+    "speakerNoteIntent": "强调：发现偏差不是失败，隐瞒才是。鼓励团队上报。"
+  },
+  {
+    "id": "slide-5",
+    "order": 5,
+    "narrativeRole": "action",
+    "title": "你的下一步",
+    "keyMessage": "本周五前完成 Responsible AI 基础模块，并在下一个项目立项时启用检查清单。",
+    "visualArchetype": "action-cards",
+    "layoutFamily": "content-body",
+    "templateCompatibility": ["ey-dark"],
+    "contentBudget": { "maxWords": 40, "maxItems": 3 },
+    "accessibilityRequirements": ["行动项有明确时间", "链接使用描述性文字", "zh-CN 语言标记"],
+    "speakerNoteIntent": "给出具体链接和操作路径，不笼统说'请大家学习'。",
+    "factualInputsRequired": ["需确认培训模块 URL 和检查清单位置"]
+  },
+  {
+    "id": "slide-6",
+    "order": 6,
+    "narrativeRole": "closing",
+    "title": "有疑问找谁",
+    "keyMessage": "Responsible AI 团队每两周开放 Office Hour，也随时接受 Teams 咨询。",
+    "visualArchetype": "statement",
+    "layoutFamily": "content-body",
+    "templateCompatibility": ["ey-dark"],
+    "contentBudget": { "maxWords": 20, "maxItems": 2 },
+    "accessibilityRequirements": ["唯一原生标题", "联系方式为真实可验证信息"],
+    "speakerNoteIntent": "收尾：不承诺录播或会后材料（用户明确禁止），只给实时支持渠道。",
+    "factualInputsRequired": ["需确认 Office Hour 时间和 Teams 频道"]
+  }
+]

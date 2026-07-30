@@ -1,0 +1,175 @@
+{
+  "project_id": "activation-run-001-responsible-ai-zh",
+  "artifact_family": "slides",
+  "language": "zh",
+  "audience": "安永内部员工（混合层级），日常参与客户 AI 项目",
+  "purpose": "内部培训：让团队理解 Responsible AI 五维度、在客户项目中如何落地、遇到偏差如何响应",
+  "confirmed_facts": [
+    "Responsible AI 覆盖公平性、可解释性、隐私、安全与人类监督",
+    "每个 AI 项目在立项、开发、部署三阶段有检查点",
+    "招聘筛选模型偏差案例：训练数据导致性别不均",
+    "Responsible AI 团队每两周开放 Office Hour",
+    "支持 Teams 实时咨询"
+  ],
+  "user_prohibitions": [
+    "不承诺录播",
+    "不承诺会后材料"
+  ],
+  "missing_information": [
+    "具体检查点清单来源文档",
+    "培训模块 URL",
+    "Office Hour 具体时间",
+    "Teams 频道名称"
+  ],
+  "brand_profile": {
+    "brand_profile": "ey",
+    "template_theme": "dark",
+    "reason": "内部培训、中低密度、屏幕演示场景，Dark 系统更适合表达型强调",
+    "tagline": "Shape the future with confidence",
+    "logo": "center-stacked-with-tagline",
+    "typography": {
+      "latin_primary": "EY Interstate",
+      "chinese_office_regular": "Microsoft YaHei",
+      "chinese_office_bold": "Microsoft YaHei Bold",
+      "chinese_cross_platform": "Noto Sans CJK SC",
+      "external_office_fallback": "Arial"
+    },
+    "deck_pacing": ["expressive", "neutral", "dense", "neutral", "scenario", "expressive"],
+    "yellow_usage": {
+      "purpose": "key emphasis only",
+      "maximum_competing_highlights_per_slide": 1,
+      "forbidden": ["yellow-text-on-white", "meaning-by-color-alone", "spectrum-standalone"]
+    },
+    "retired": ["ey-panel"]
+  },
+  "accessibility_contract": {
+    "automatically_applied": [
+      "每页唯一原生标题（6/6）",
+      "中文 CJK runs 设置 zh-CN (2052) 语言元数据",
+      "Latin/数字 runs 设置 en-US (1033)",
+      "Spectrum 边框与分隔线标记为 decorative 并排除出阅读顺序",
+      "标题与 keyMessage 不重复",
+      "不以颜色作为唯一信息载体"
+    ],
+    "needs_human_review": [
+      {
+        "item": "Responsible AI 原则示意图的 alt text",
+        "reason": "尚无确认的视觉素材来源，alt text 需在素材确定后由人工核实事实准确性"
+      }
+    ],
+    "blocked": []
+  },
+  "outline": [
+    "为什么 Responsible AI 是安永品牌承诺",
+    "Responsible AI 五维度",
+    "在客户项目中落地：三阶段检查点",
+    "当模型出现偏差：场景演练",
+    "你的下一步行动",
+    "有疑问找谁"
+  ],
+  "artifact_plan": [
+    {
+      "id": "slide-1",
+      "order": 1,
+      "narrativeRole": "opening",
+      "title": "Responsible AI 是安永的品牌承诺",
+      "keyMessage": "对客户而言，我们如何构建 AI 与如何交付 AI 同样重要。",
+      "visualArchetype": "statement",
+      "layoutFamily": "title-slide",
+      "templateCompatibility": ["ey-dark"],
+      "contentBudget": { "maxWords": 25, "maxItems": 2 },
+      "accessibilityRequirements": ["唯一原生标题", "zh-CN 语言元数据", "EY logo 仅标题页"],
+      "speakerNoteIntent": "开场定调：这不是合规要求，是安永身份的一部分。"
+    },
+    {
+      "id": "slide-2",
+      "order": 2,
+      "narrativeRole": "context",
+      "title": "什么是 Responsible AI",
+      "keyMessage": "Responsible AI 覆盖公平性、可解释性、隐私、安全与人类监督五个维度。",
+      "visualArchetype": "three-part-framework",
+      "layoutFamily": "content-body",
+      "templateCompatibility": ["ey-dark"],
+      "contentBudget": { "maxWords": 60, "maxItems": 5 },
+      "accessibilityRequirements": ["阅读顺序匹配视觉顺序", "不以颜色区分维度", "表头语义正确"],
+      "speakerNoteIntent": "逐条解释五个维度，各举一个客户场景中的真实风险。"
+    },
+    {
+      "id": "slide-3",
+      "order": 3,
+      "narrativeRole": "process",
+      "title": "在客户项目中落地",
+      "keyMessage": "每个 AI 项目在立项、开发、部署三个阶段各有对应的 Responsible AI 检查点。",
+      "visualArchetype": "process-flow",
+      "layoutFamily": "content-body",
+      "templateCompatibility": ["ey-dark"],
+      "contentBudget": { "maxWords": 55, "maxItems": 3 },
+      "accessibilityRequirements": ["流程图阅读顺序从左到右", "阶段标签不仅靠颜色", "zh-CN 语言标记"],
+      "speakerNoteIntent": "用最近一个审计项目的例子说明检查点如何触发。",
+      "factualInputsRequired": ["需确认具体检查点清单来源"]
+    },
+    {
+      "id": "slide-4",
+      "order": 4,
+      "narrativeRole": "scenario",
+      "title": "当模型出现偏差",
+      "keyMessage": "一个招聘筛选模型因训练数据偏差导致性别不均——发现、响应、修复的全过程。",
+      "visualArchetype": "scenario-journey",
+      "layoutFamily": "content-body",
+      "templateCompatibility": ["ey-dark"],
+      "contentBudget": { "maxWords": 50, "maxItems": 4 },
+      "accessibilityRequirements": ["场景叙述不含推断身份", "阅读顺序逻辑连贯", "无颜色唯一信号"],
+      "speakerNoteIntent": "强调：发现偏差不是失败，隐瞒才是。鼓励团队上报。"
+    },
+    {
+      "id": "slide-5",
+      "order": 5,
+      "narrativeRole": "action",
+      "title": "你的下一步",
+      "keyMessage": "本周五前完成 Responsible AI 基础模块，并在下一个项目立项时启用检查清单。",
+      "visualArchetype": "action-cards",
+      "layoutFamily": "content-body",
+      "templateCompatibility": ["ey-dark"],
+      "contentBudget": { "maxWords": 40, "maxItems": 3 },
+      "accessibilityRequirements": ["行动项有明确时间", "链接使用描述性文字", "zh-CN 语言标记"],
+      "speakerNoteIntent": "给出具体链接和操作路径，不笼统说'请大家学习'。",
+      "factualInputsRequired": ["需确认培训模块 URL 和检查清单位置"]
+    },
+    {
+      "id": "slide-6",
+      "order": 6,
+      "narrativeRole": "closing",
+      "title": "有疑问找谁",
+      "keyMessage": "Responsible AI 团队每两周开放 Office Hour，也随时接受 Teams 咨询。",
+      "visualArchetype": "statement",
+      "layoutFamily": "content-body",
+      "templateCompatibility": ["ey-dark"],
+      "contentBudget": { "maxWords": 20, "maxItems": 2 },
+      "accessibilityRequirements": ["唯一原生标题", "联系方式为真实可验证信息"],
+      "speakerNoteIntent": "收尾：不承诺录播或会后材料（用户明确禁止），只给实时支持渠道。",
+      "factualInputsRequired": ["需确认 Office Hour 时间和 Teams 频道"]
+    }
+  ],
+  "human_voice_profile": {
+    "strength": "light",
+    "language": "zh",
+    "genre": "training-slide",
+    "result": "对客户而言，我们如何构建 AI 与如何交付 AI 同样重要。| Responsible AI 覆盖公平性、可解释性、隐私、安全与人类监督五个维度。| 每个 AI 项目在立项、开发、部署三个阶段各有对应的检查点。| 一个招聘筛选模型因训练数据偏差导致性别不均——发现、响应、修复的全过程。| 本周五前完成基础模块，并在下一个项目立项时启用检查清单。| Responsible AI 团队每两周开放 Office Hour，也随时接受 Teams 咨询。",
+    "changes": [
+      {
+        "original": "Responsible AI 检查点",
+        "revised": "检查点",
+        "category": "structural",
+        "reason": "slide-3 keyMessage 中重复出现 Responsible AI，上下文已明确主题，去除冗余"
+      },
+      {
+        "original": "Responsible AI 基础模块",
+        "revised": "基础模块",
+        "category": "structural",
+        "reason": "slide-5 keyMessage 同上，标题已含 Responsible AI，keyMessage 不必重复"
+      }
+    ],
+    "protected_spans_skipped": 3
+  },
+  "runtime_target": "powerpoint-com-benchmark"
+}

@@ -1,0 +1,21 @@
+{
+  "brand_profile": "ey",
+  "template_theme": "dark",
+  "reason": "内部培训、中低密度、屏幕演示场景，Dark 系统更适合表达型强调",
+  "tagline": "Shape the future with confidence",
+  "logo": "center-stacked-with-tagline",
+  "typography": {
+    "latin_primary": "EY Interstate",
+    "chinese_office_regular": "Microsoft YaHei",
+    "chinese_office_bold": "Microsoft YaHei Bold",
+    "chinese_cross_platform": "Noto Sans CJK SC",
+    "external_office_fallback": "Arial"
+  },
+  "deck_pacing": ["expressive", "neutral", "dense", "neutral", "scenario", "expressive"],
+  "yellow_usage": {
+    "purpose": "key emphasis only",
+    "maximum_competing_highlights_per_slide": 1,
+    "forbidden": ["yellow-text-on-white", "meaning-by-color-alone", "spectrum-standalone"]
+  },
+  "retired": ["ey-panel"]
+}

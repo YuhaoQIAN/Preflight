@@ -1,0 +1,30 @@
+{
+  "verdict": "needs-confirmation",
+  "summary": "Deck plan 结构完整、品牌合规、用户禁令已遵守；但 slides generation 为 benchmark-only，无通用渲染器，无法产出真实 PPTX，视觉验收证据缺失。",
+  "blocking": [],
+  "needs_confirmation": [
+    {
+      "item": "视觉验收证据（PNG 导出 / montage）",
+      "why": "slides.generation = benchmark-only（硬编码六页参考），非通用渲染器；无法产出真实文件供视觉 QA"
+    },
+    {
+      "item": "slide-3/5/6 的 factualInputsRequired 尚未确认",
+      "why": "检查点清单来源、培训模块 URL、Office Hour 时间需用户补充后方可解除"
+    }
+  ],
+  "advisories": [
+    "human-voice-zh 以 light 强度运行，剩余模式为非阻塞性",
+    "artifact-preflight-review 因无渲染产物而延迟执行——计划层面审阅已完成"
+  ],
+  "auto_applied": [
+    "唯一原生标题（6/6）",
+    "zh-CN (2052) 语言元数据覆盖 CJK runs",
+    "Spectrum 边框与分隔线标记为 decorative",
+    "Dark 主题（内部培训 + 屏幕演示）",
+    "pacing: expressive → neutral → dense → neutral → scenario → expressive",
+    "未承诺录播或会后材料（用户禁令）",
+    "未捏造统计数据（所有数字来自 confirmed-facts 或标记为 factualInputsRequired）",
+    "EY Panel 未使用",
+    "runtime-capability 已读取：slides.generation = benchmark-only，未承诺真实文件路径"
+  ]
+}

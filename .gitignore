@@ -1,5 +1,5 @@
-# Dependencies
-/node_modules
+# ── Dependencies (web app) ──────────────────────────────
+/web/node_modules/
 /.pnp
 .pnp.*
 .yarn/*
@@ -8,93 +8,51 @@
 !.yarn/releases
 !.yarn/versions
 
-# Testing
-/coverage
+# ── Next.js build output (web app) ──────────────────────
+/web/.next/
+/web/out/
+/web/build/
+/web/coverage/
 
-# Next.js
-/.next/
-/out/
+# ── TypeScript build info ───────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
 
-# Production
-/build
-
-# Misc
-.DS_Store
-*.pem
-
-# Debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# Environment variables
+# ── Environment variables ───────────────────────────────
 .env
 .env.*
 
-# Vercel
+# ── Vercel ──────────────────────────────────────────────
 .vercel
 
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
-
-# Private organization assets (templates, brand materials, source docs)
-/private-assets/
-
-# Generated artifacts and temporary files
-/generated/
-/tmp/
-/.preflight-cache/
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
+# ── Misc ────────────────────────────────────────────────
 .DS_Store
 *.pem
-
-# debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
-
-# vercel
-.vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-
-# Private/internal organization assets (EY templates, brand materials)
+# ── Private organization assets (EY templates, brand materials, source docs) ──
 /private-assets/
 
-# Generated artifacts and temporary rendering files
+# ── Generated artifacts and temporary files ─────────────
 /generated/
 /tmp/
 /.preflight-cache/
+/screenshots/
 
-# Documentation archive
+# ── Quarantine & release artifacts (local only) ─────────
+/_cleanup-quarantine/
+/releases/
+
+# ── Competition submission artifacts ────────────────────
+/submission/
+
+# ── Documentation archive ───────────────────────────────
 /docs/archive/
+
+# ── Development session screenshots (not baselines) ─────
+/tests/visual/*.png
+
+# NOTE: .qoder/skills/ (the Preflight Skill Pack) is intentionally tracked.

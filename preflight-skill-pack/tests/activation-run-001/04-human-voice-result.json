@@ -1,0 +1,21 @@
+{
+  "strength": "light",
+  "language": "zh",
+  "genre": "training-slide",
+  "result": "对客户而言，我们如何构建 AI 与如何交付 AI 同样重要。| Responsible AI 覆盖公平性、可解释性、隐私、安全与人类监督五个维度。| 每个 AI 项目在立项、开发、部署三个阶段各有对应的检查点。| 一个招聘筛选模型因训练数据偏差导致性别不均——发现、响应、修复的全过程。| 本周五前完成基础模块，并在下一个项目立项时启用检查清单。| Responsible AI 团队每两周开放 Office Hour，也随时接受 Teams 咨询。",
+  "changes": [
+    {
+      "original": "Responsible AI 检查点",
+      "revised": "检查点",
+      "category": "structural",
+      "reason": "slide-3 keyMessage 中重复出现 Responsible AI，上下文已明确主题，去除冗余"
+    },
+    {
+      "original": "Responsible AI 基础模块",
+      "revised": "基础模块",
+      "category": "structural",
+      "reason": "slide-5 keyMessage 同上，标题已含 Responsible AI，keyMessage 不必重复"
+    }
+  ],
+  "protected_spans_skipped": 3
+}

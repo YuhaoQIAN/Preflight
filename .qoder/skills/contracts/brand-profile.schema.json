@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "preflight/brand-profile.schema.json",
+  "title": "BrandProfile",
+  "description": "Output contract of the ey-brand-system skill. Structured brand decisions the deck composer and renderer consume. Field names here are canonical; every skill and the runtime must use these exact names.",
+  "type": "object",
+  "required": ["brand_profile", "template_theme", "reason", "typography", "yellow_usage", "retired"],
+  "additionalProperties": false,
+  "properties": {
+    "brand_profile": { "const": "ey" },
+    "template_theme": { "enum": ["dark", "light"] },
+    "reason": { "type": "string", "minLength": 1 },
+    "tagline": { "type": "string" },
+    "logo": { "type": "string" },
+    "typography": {
+      "type": "object",
+      "required": ["latin_primary", "chinese_office_regular", "chinese_office_bold", "chinese_cross_platform", "external_office_fallback"],
+      "additionalProperties": false,
+      "properties": {
+        "latin_primary": { "type": "string" },
+        "chinese_office_regular": { "type": "string" },
+        "chinese_office_bold": { "type": "string" },
+        "chinese_cross_platform": { "type": "string" },
+        "external_office_fallback": { "type": "string" }
+      }
+    },
+    "deck_pacing": {
+      "type": "array",
+      "items": { "enum": ["expressive", "neutral", "scenario", "dense"] }
+    },
+    "yellow_usage": {
+      "type": "object",
+      "required": ["purpose", "maximum_competing_highlights_per_slide", "forbidden"],
+      "additionalProperties": false,
+      "properties": {
+        "purpose": { "type": "string" },
+        "maximum_competing_highlights_per_slide": { "type": "integer", "minimum": 0 },
+        "forbidden": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "retired": { "type": "array", "items": { "type": "string" } }
+  }
+}

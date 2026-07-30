@@ -1,0 +1,80 @@
+[
+  {
+    "id": "slide-1",
+    "order": 1,
+    "narrativeRole": "opening",
+    "title": "Accessibility Is a Brand Requirement",
+    "keyMessage": "EY's brand identity includes inclusiveness — accessible decks are not optional.",
+    "visualArchetype": "statement",
+    "layoutFamily": "title-slide",
+    "templateCompatibility": ["ey-light"],
+    "contentBudget": { "maxWords": 20, "maxItems": 2 },
+    "accessibilityRequirements": ["unique native title", "en-US language tag"],
+    "speakerNoteIntent": "Set the tone: this is not compliance theater, it's who we are."
+  },
+  {
+    "id": "slide-2",
+    "order": 2,
+    "narrativeRole": "context",
+    "title": "The 4 Most Common Failures",
+    "keyMessage": "Missing alt text, no reading order, color-only meaning, no language tags.",
+    "visualArchetype": "comparison-matrix",
+    "layoutFamily": "content-four-quadrant",
+    "templateCompatibility": ["ey-light"],
+    "contentBudget": { "maxWords": 60, "maxItems": 4 },
+    "accessibilityRequirements": ["table headers present", "no color-only differentiation"],
+    "speakerNoteIntent": "Walk through each failure with a real example from a past deck."
+  },
+  {
+    "id": "slide-3",
+    "order": 3,
+    "narrativeRole": "process",
+    "title": "Fix 1: Alt Text That Works",
+    "keyMessage": "State the purpose and key takeaway, not the pixels.",
+    "visualArchetype": "before-after",
+    "layoutFamily": "content-two-column",
+    "templateCompatibility": ["ey-light"],
+    "contentBudget": { "maxWords": 50, "maxItems": 2 },
+    "accessibilityRequirements": ["alt text on example images", "reading order logical"],
+    "speakerNoteIntent": "Show a bad alt text vs. a good one. Emphasize: no generic filler."
+  },
+  {
+    "id": "slide-4",
+    "order": 4,
+    "narrativeRole": "process",
+    "title": "Fix 2: Reading Order and Color",
+    "keyMessage": "Decorative objects excluded; never use color as the sole signal.",
+    "visualArchetype": "two-column-comparison",
+    "layoutFamily": "content-two-column",
+    "templateCompatibility": ["ey-light"],
+    "contentBudget": { "maxWords": 50, "maxItems": 3 },
+    "accessibilityRequirements": ["reading order matches visual", "icon + label alongside color"],
+    "speakerNoteIntent": "Demo the Reading Order pane in PowerPoint. Show a color-only chart fixed with patterns."
+  },
+  {
+    "id": "slide-5",
+    "order": 5,
+    "narrativeRole": "data",
+    "title": "Fix 3: Language Tags",
+    "keyMessage": "zh-CN (2052) for Chinese runs, en-US (1033) for English — screen readers depend on it.",
+    "visualArchetype": "focused-metric",
+    "layoutFamily": "content-body",
+    "templateCompatibility": ["ey-light"],
+    "contentBudget": { "maxWords": 40, "maxItems": 2 },
+    "accessibilityRequirements": ["language metadata per run", "no blanket digit tagging"],
+    "speakerNoteIntent": "Explain why a blanket rule fails: URLs, product names, abbreviations need judgement."
+  },
+  {
+    "id": "slide-6",
+    "order": 6,
+    "narrativeRole": "closing",
+    "title": "What the Checker Catches — and What Needs You",
+    "keyMessage": "The Microsoft Accessibility Checker catches ~60%; the rest needs human judgment.",
+    "visualArchetype": "statement",
+    "layoutFamily": "content-body",
+    "templateCompatibility": ["ey-light"],
+    "contentBudget": { "maxWords": 30, "maxItems": 2 },
+    "accessibilityRequirements": ["unique native title", "no claim of fully accessible"],
+    "speakerNoteIntent": "Close with: 2 minutes per slide. Run the Checker, then do the human pass."
+  }
+]
